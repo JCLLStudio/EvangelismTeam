@@ -322,22 +322,23 @@
     .part-head {
       display: flex;
       align-items: center;
-      gap: 12px;
+      justify-content: center;
+      gap: 10px;
       margin: 0 0 20px;
+      text-align: center;
     }
+    /* Solid color square markers replace the decorative role icons. */
     .role-icon {
-      width: 42px;
-      height: 42px;
+      width: 14px;
+      height: 14px;
       flex: none;
-      display: grid;
-      place-items: center;
-      border: 1px solid color-mix(in srgb, var(--role) 45%, transparent);
-      border-radius: 14px;
-      color: var(--role);
-      background: color-mix(in srgb, var(--role) 12%, transparent);
-      box-shadow: 0 8px 22px -12px var(--role);
+      display: block;
+      border: 0;
+      border-radius: 3px;
+      background: var(--role);
+      box-shadow: 0 0 16px color-mix(in srgb, var(--role) 55%, transparent);
     }
-    .role-icon svg { width: 21px; height: 21px; }
+    .role-icon svg { display: none; }
     .role-label {
       margin: 0;
       color: var(--text);
@@ -358,6 +359,7 @@
     .lyrics {
       color: #e9eaf6;
       white-space: pre-line;
+      text-align: center;
       font-size: clamp(16px, 1.55vw, 19px);
       line-height: 1.58;
       font-weight: 480;
