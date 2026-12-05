@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>Christmas in Our Hearts — Group Lyrics</title>
+  <style>
+    /* CHRISTMAS IN OUR HEARTS — STANDALONE GROUP PRESENTATION */
+    :root {
+      --bg:#101827; --text:#f8fafc; --muted:#cbd5e1;
+      --green:#65e68b; --cyan:#67e8f9; --pink:#f0abfc;
+      --yellow:#fde047; --gold:#fbbf24; --scale:1;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;min-height:100vh;color:var(--text);
+      background:radial-gradient(ellipse at 15% 0%,rgba(34,197,94,.13),transparent 34rem),
+      radial-gradient(ellipse at 90% 10%,rgba(250,204,21,.12),transparent 30rem),var(--bg);
+      font-family:Arial,Helvetica,sans-serif;line-height:1.45}
+    .topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;
+      justify-content:space-between;gap:12px;padding:12px clamp(14px,3vw,32px);
+      background:rgba(10,16,28,.92);border-bottom:1px solid rgba(255,255,255,.12);
+      backdrop-filter:blur(12px)}
+    .topbar strong{font-size:.95rem;letter-spacing:.02em}
+    .controls{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
+    button{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:8px 13px;
+      color:var(--text);background:#26354d;font:inherit;font-size:.85rem;font-weight:700;cursor:pointer}
+    button:hover{background:#344762}
+    button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+    header{max-width:1400px;margin:0 auto;padding:clamp(28px,5vw,54px) 20px 24px;text-align:center}
+    h1{margin:0;font-size:clamp(2rem,5vw,4rem);line-height:1.08;letter-spacing:-.035em}
+    .subtitle{margin:12px 0 0;color:var(--muted);font-size:clamp(.95rem,1.8vw,1.2rem)}
+    main{width:min(1400px,100%);margin:0 auto;padding:0 clamp(14px,3vw,34px) 64px}
+    .lyrics-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}
+    .column{display:grid;gap:22px;min-width:0}
+    .part{padding:clamp(18px,2.5vw,30px);background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));
+      border:1px solid rgba(255,255,255,.12);border-radius:20px;box-shadow:0 12px 30px rgba(0,0,0,.16);break-inside:avoid}
+    .part h2{display:inline-block;margin:0 0 14px;padding:5px 11px 6px;border-radius:7px;color:#101827;
+      font-size:clamp(1rem,1.6vw,1.25rem);line-height:1.15}
+    .pastor h2{background:var(--green)} .boys h2{background:var(--cyan)}
+    .girls h2{background:var(--pink)} .everyone h2,.audience h2{background:var(--yellow)}
+    .lyrics{white-space:pre-line;font-size:clamp(1.08rem,1.55vw,1.42rem);line-height:1.48;font-weight:500}
+    .stanza+.stanza{margin-top:1.05em}
+    .closing{margin-top:22px;padding:20px;text-align:center;color:#fef3c7;border:1px solid rgba(251,191,36,.25);
+      border-radius:16px;background:rgba(251,191,36,.07);font-weight:700;letter-spacing:.02em}
+    footer{padding:20px;color:#94a3b8;text-align:center;font-size:.82rem}
+    body.presentation .topbar{display:none}
+    body.presentation header{padding-top:26px}
+    body.presentation main{width:min(1600px,100%)}
+    body.presentation .part{background:rgba(255,255,255,.045)}
+    body.presentation .lyrics{font-size:clamp(1.25rem,2vw,1.8rem);line-height:1.55}
+    @media(max-width:760px){.lyrics-grid{grid-template-columns:1fr}
+      .topbar{align-items:flex-start;flex-direction:column}.controls{justify-content:flex-start}
+      body.presentation .lyrics{font-size:clamp(1.15rem,4vw,1.45rem)}}
+    @media print{:root{--bg:#fff;--text:#111827;--muted:#475569}body{background:#fff;color:#111827}
+      .topbar{display:none!important}header{padding-top:12px}.part{color:#111827;background:#fff;border:1px solid #cbd5e1;box-shadow:none}
+      .lyrics{font-size:13pt}.closing{color:#111827;background:#fff}.lyrics-grid,.column{gap:12px}}
+  </style>
+</head>
+<body>
+  <nav class="topbar" aria-label="Presentation controls">
+    <strong>GROUP LYRICS PRESENTATION</strong>
+    <div class="controls">
+      <button type="button" id="smaller" aria-label="Decrease text size">A−</button>
+      <button type="button" id="larger" aria-label="Increase text size">A+</button>
+      <button type="button" id="present">Presentation Mode</button>
+      <button type="button" id="print">Print</button>
+    </div>
+  </nav>
+  <header><h1>Christmas in Our Hearts</h1><p class="subtitle">Group Presentation Lyrics</p></header>
+  <main>
+    <div class="lyrics-grid">
+      <div class="column">
+        <section class="part pastor"><h2>Pastor Jules:</h2><div class="lyrics">
+          <div class="stanza">Whenever I see girls and boys
+Selling lanterns on the streets
+I remember the child
+In the manger as he sleeps</div>
+          <div class="stanza">Wherever there are people
+Giving gifts, exchanging cards
+I believe that Christmas
+Is truly in their hearts</div>
+        </div></section>
+        <section class="part boys"><h2>All Boys:</h2><div class="lyrics"><div class="stanza">Let's light our Christmas trees
+For a bright tomorrow
+Where nations are at peace
+And all are one in God</div></div></section>
+        <section class="part girls"><h2>All Girls:</h2><div class="lyrics">
+          <div class="stanza">Let's sing Merry Christmas
+And a happy holiday
+This season may we never forget
+The love we have for Jesus</div>
+          <div class="stanza">Let him be the one to guide us
+As another new year starts
+And may the spirit of Christmas
+Be always in our hearts</div>
+        </div></section>
+        <section class="part boys"><h2>All Boys:</h2><div class="lyrics">
+          <div class="stanza">In every prayer and every song
+The community unites
+Celebrating the birth
+Of our Savior, Jesus Christ</div>
+          <div class="stanza">Let love, like that starlight
+On that first Christmas morn
+Lead us back to the manger
+Where Christ the child was born</div>
+          <div class="stanza">So, come let us rejoice
+Come and sing a Christmas carol
+With one big joyful voice
+Proclaim the name of the Lord</div>
+        </div></section>
+      </div>
+      <div class="column">
+        <section class="part everyone"><h2>Everyone:</h2><div class="lyrics">
+          <div class="stanza">Let's sing Merry Christmas
+And a happy holiday
+This season may we never forget
+The love we have for Jesus</div>
+          <div class="stanza">Let him be the one to guide us
+As another new year starts
+And may the spirit of Christmas
+Be always in our hearts</div>
+        </div></section>
+        <section class="part audience"><h2>Everyone with Audience:</h2><div class="lyrics"><div class="stanza">Let's sing Merry Christmas
+And a happy holiday
+This season may we never forget
+The love we have for Jesus
+Let him be the one to guide us
+As another new year starts
+And may the spirit of Christmas
+Be always in our hearts</div></div></section>
+      </div>
+    </div>
+    <div class="closing">CHRISTMAS IN OUR HEARTS</div>
+  </main>
+  <footer>Christmas in Our Hearts • Group Presentation</footer>
+  <script>
+    // Presentation controls
+    const body = document.body;
+    let lyricScale = 1;
+    document.getElementById('present').addEventListener('click', () => {
+      body.classList.toggle('presentation');
+      document.getElementById('present').textContent =
+        body.classList.contains('presentation') ? 'Exit Presentation' : 'Presentation Mode';
+    });
+    document.getElementById('larger').addEventListener('click', () => {
+      lyricScale = Math.min(1.5, lyricScale + 0.1); updateTextSize();
+    });
+    document.getElementById('smaller').addEventListener('click', () => {
+      lyricScale = Math.max(0.8, lyricScale - 0.1); updateTextSize();
+    });
+    function updateTextSize() {
+      document.querySelectorAll('.lyrics').forEach(element => {
+        element.style.fontSize = `calc(clamp(1.08rem, 1.55vw, 1.42rem) * ${lyricScale})`;
+      });
+    }
+    document.getElementById('print').addEventListener('click', () => window.print());
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        body.classList.remove('presentation');
+        document.getElementById('present').textContent = 'Presentation Mode';
+      }
+    });
+  </script>
+</body>
+</html>
