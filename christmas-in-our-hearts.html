@@ -180,18 +180,16 @@
       letter-spacing: -.025em;
       white-space: nowrap;
     }
+    /* Simple solid gold circle replaces the logo artwork. */
     .brand-mark {
-      width: 30px;
-      height: 30px;
+      width: 14px;
+      height: 14px;
       flex: none;
-      display: grid;
-      place-items: center;
-      border-radius: 10px;
-      color: #061b18;
-      background: linear-gradient(135deg, #a6ffeb, var(--mint) 48%, #22c7ff);
-      box-shadow: 0 5px 20px rgba(46,242,196,.25);
+      display: block;
+      border-radius: 50%;
+      background: #ffd479;
+      box-shadow: 0 0 16px rgba(255,212,121,.38);
     }
-    .brand-mark svg { width: 18px; height: 18px; }
     .toolbar-actions { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 7px; }
     .tool-btn {
       min-height: 40px;
@@ -483,11 +481,7 @@
 
   <nav class="toolbar" aria-label="Presentation controls">
     <div class="brand">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 3v18M5 10h14M7.5 6.5 12 3l4.5 3.5"/>
-        </svg>
-      </span>
+      <span class="brand-mark" aria-hidden="true"></span>
       <span>Christmas in Our Hearts</span>
     </div>
     <div class="toolbar-actions">
